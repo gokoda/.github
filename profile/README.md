@@ -19,10 +19,7 @@
 
 | Package | Description | Status |
 | :--- | :--- | :--- |
-| [`gokoda/bus`](https://github.com/gokoda/bus) | In-process & distributed command/query/event dispatcher | `Planned` |
-| [`gokoda/http`](https://github.com/gokoda/http) | Fast HTTP server utilities, middleware, and response helpers | `Planned` |
-| [`gokoda/config`](https://github.com/gokoda/config) | Type-safe environment and file configuration loader | `Planned` |
-| [`gokoda/log`](https://github.com/gokoda/log) | Structured, zero-allocation logging wrappers | `Planned` |
+| [`gokoda/ids`](https://github.com/gokoda/ids) | A stateless, time ordered and globally unique identifier generator | `Planned` |
 
 *(Update the rows above as you publish your initial repositories.)*
 
