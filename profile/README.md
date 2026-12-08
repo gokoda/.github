@@ -34,6 +34,8 @@
 | [`gokoda/plug/grpc-client`](https://github.com/gokoda/plug/tree/main/grpc-client) | gRPC connections with deadlines, retries and error mapping | `v0.1.1` |
 | [`gokoda/plug/telemetry`](https://github.com/gokoda/plug/tree/main/telemetry) | OpenTelemetry setup: OTLP traces and metrics, trace IDs in logs | `v0.2.0` |
 
+[`gokoda/examples`](https://github.com/gokoda/examples) shows them together: payroll, search and bank services with Postgres, Redis, Elasticsearch, and Pulsar or NATS.
+
 ---
 
 ### Quick Start
