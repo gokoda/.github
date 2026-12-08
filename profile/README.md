@@ -20,6 +20,7 @@
 | Package | Description | Status |
 | :--- | :--- | :--- |
 | [`gokoda/ids`](https://github.com/gokoda/ids) | A stateless, time ordered and globally unique identifier generator | `Planned` |
+| [`gokoda/plug/nats`](https://github.com/gokoda/plug/tree/main/nats) | NATS JetStream for Gokoda services: the `plug/pulsar` API, per-key ordering, deduplication, in about 50 MB of memory | `Unreleased` |
 
 *(Update the rows above as you publish your initial repositories.)*
 
