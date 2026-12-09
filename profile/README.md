@@ -19,7 +19,7 @@
 
 | Package | Description | Latest |
 | :--- | :--- | :--- |
-| [`gokoda/core`](https://github.com/gokoda/core) | Services from modules: app lifecycle, config, logs, errors, DDD building blocks, events, money, DI, service discovery | `v0.6.0` |
+| [`gokoda/core`](https://github.com/gokoda/core) | Services from modules: app lifecycle, config, logs, errors, DDD building blocks, events, money, DI, service discovery | `v0.7.0` |
 | [`gokoda/ids`](https://github.com/gokoda/ids) | Stateless, time-ordered, globally unique identifiers | `v0.1.0` |
 | [`gokoda/porm`](https://github.com/gokoda/porm) | Light Postgres ORM: typed repositories, persistence records, tables from the models, transactional outbox | `v0.4.0` |
 | [`gokoda/plug/pg`](https://github.com/gokoda/plug/tree/main/pg) | Postgres pool, transactions in the context, migrations, advisory locks | `v0.1.1` |
@@ -29,7 +29,7 @@
 | [`gokoda/plug/nats`](https://github.com/gokoda/plug/tree/main/nats) | NATS JetStream with the Pulsar API: per-key ordering, deduplication, broadcast consumers, in about 50 MB of memory | `v0.2.0` |
 | [`gokoda/plug/etcd`](https://github.com/gokoda/plug/tree/main/etcd) | Optional service discovery: servers register by name, clients call `discovery:///payroll`, for where DNS doesn't reach | `v0.1.0` |
 | [`gokoda/plug/events`](https://github.com/gokoda/plug/tree/main/events) | Which topic each domain event goes to and how it is encoded (JSON or a protobuf envelope) | `v0.1.0` |
-| [`gokoda/plug/http-server`](https://github.com/gokoda/plug/tree/main/http-server) | HTTP APIs on net/http: error-returning handlers, request IDs, health endpoints, discovery registration | `v0.2.0` |
+| [`gokoda/plug/http-server`](https://github.com/gokoda/plug/tree/main/http-server) | HTTP APIs on net/http: route groups with middleware, error-returning handlers, generated OpenAPI 3.1, health endpoints, discovery registration | `v0.3.0` |
 | [`gokoda/plug/http-client`](https://github.com/gokoda/plug/tree/main/http-client) | Typed JSON calls with safe retries, request ID propagation and `discovery://` URLs | `v0.2.0` |
 | [`gokoda/plug/grpc-server`](https://github.com/gokoda/plug/tree/main/grpc-server) | gRPC services with request IDs, logging, recovery, error mapping and discovery registration | `v0.2.0` |
 | [`gokoda/plug/grpc-client`](https://github.com/gokoda/plug/tree/main/grpc-client) | gRPC connections with deadlines, retries, error mapping and `discovery:///` targets | `v0.2.0` |
